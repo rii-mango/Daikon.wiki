@@ -39,6 +39,8 @@ daikon
         * [.getTR()](#daikon.Image+getTR) ⇒ <code>number</code>
         * [.getTag(group, element)](#daikon.Image+getTag) ⇒ <code>[Tag](#daikon.Tag)</code>
         * [.getPixelData()](#daikon.Image+getPixelData) ⇒ <code>[Tag](#daikon.Tag)</code>
+        * [.getRawData()](#daikon.Image+getRawData) ⇒ <code>ArrayBuffer</code>
+        * [.getInterpretedData(asArray, asObject)](#daikon.Image+getInterpretedData) ⇒ <code>Float32Array</code> &#124; <code>Array</code> &#124; <code>object</code>
         * [.hasPixelData()](#daikon.Image+hasPixelData) ⇒ <code>boolean</code>
         * [.getOrientation()](#daikon.Image+getOrientation) ⇒ <code>string</code>
         * [.isMosaic()](#daikon.Image+isMosaic) ⇒ <code>boolean</code>
@@ -175,6 +177,8 @@ The Image constructor.
     * [.getTR()](#daikon.Image+getTR) ⇒ <code>number</code>
     * [.getTag(group, element)](#daikon.Image+getTag) ⇒ <code>[Tag](#daikon.Tag)</code>
     * [.getPixelData()](#daikon.Image+getPixelData) ⇒ <code>[Tag](#daikon.Tag)</code>
+    * [.getRawData()](#daikon.Image+getRawData) ⇒ <code>ArrayBuffer</code>
+    * [.getInterpretedData(asArray, asObject)](#daikon.Image+getInterpretedData) ⇒ <code>Float32Array</code> &#124; <code>Array</code> &#124; <code>object</code>
     * [.hasPixelData()](#daikon.Image+hasPixelData) ⇒ <code>boolean</code>
     * [.getOrientation()](#daikon.Image+getOrientation) ⇒ <code>string</code>
     * [.isMosaic()](#daikon.Image+isMosaic) ⇒ <code>boolean</code>
@@ -361,6 +365,22 @@ Returns a tag matching the specified group and element.
 Returns the pixel data tag.
 
 **Kind**: instance method of <code>[Image](#daikon.Image)</code>  
+<a name="daikon.Image+getRawData"></a>
+#### image.getRawData() ⇒ <code>ArrayBuffer</code>
+Returns the raw pixel data.
+
+**Kind**: instance method of <code>[Image](#daikon.Image)</code>  
+<a name="daikon.Image+getInterpretedData"></a>
+#### image.getInterpretedData(asArray, asObject) ⇒ <code>Float32Array</code> &#124; <code>Array</code> &#124; <code>object</code>
+Returns interpreted pixel data (considers datatype, byte order, data scales).
+
+**Kind**: instance method of <code>[Image](#daikon.Image)</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| asArray | <code>boolean</code> | if true, the returned data is a JavaScript Array |
+| asObject | <code>boolean</code> | if true, an object is returned with properties: data, min, max, minIndex, maxIndex, numCols, numRows |
+
 <a name="daikon.Image+hasPixelData"></a>
 #### image.hasPixelData() ⇒ <code>boolean</code>
 Returns true if pixel data is found.
