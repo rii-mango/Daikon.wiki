@@ -88,6 +88,7 @@ daikon
             * [.concatenateImageData(progressMeter, onFinishedImageRead)](#daikon.Series+concatenateImageData)
         * _static_
             * [.useExplicitOrdering](#daikon.Series.useExplicitOrdering) : <code>boolean</code>
+            * [.useExplicitSpacing](#daikon.Series.useExplicitSpacing) : <code>number</code>
             * [.parseImage(data)](#daikon.Series.parseImage) ⇒ [<code>Image</code>](#daikon.Image) \| <code>null</code>
     * [.Siemens](#daikon.Siemens) : <code>function</code>
         * [.readHeader()](#daikon.Siemens+readHeader) ⇒ <code>string</code>
@@ -687,6 +688,7 @@ The Series constructor.
         * [.concatenateImageData(progressMeter, onFinishedImageRead)](#daikon.Series+concatenateImageData)
     * _static_
         * [.useExplicitOrdering](#daikon.Series.useExplicitOrdering) : <code>boolean</code>
+        * [.useExplicitSpacing](#daikon.Series.useExplicitSpacing) : <code>number</code>
         * [.parseImage(data)](#daikon.Series.parseImage) ⇒ [<code>Image</code>](#daikon.Image) \| <code>null</code>
 
 <a name="daikon.Series+toString"></a>
@@ -745,6 +747,12 @@ Concatenates image data (asynchronously).
 
 #### Series.useExplicitOrdering : <code>boolean</code>
 True to keep original order of images, ignoring metadata-based ordering.
+
+**Kind**: static property of [<code>Series</code>](#daikon.Series)  
+<a name="daikon.Series.useExplicitSpacing"></a>
+
+#### Series.useExplicitSpacing : <code>number</code>
+A hint to software to use this explicit distance (mm) between slices (see daikon.Series.useExplicitOrdering)
 
 **Kind**: static property of [<code>Series</code>](#daikon.Series)  
 <a name="daikon.Series.parseImage"></a>
